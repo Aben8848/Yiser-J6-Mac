@@ -1,0 +1,24 @@
+# Yiser-J6 Mac Bridge configuration
+# Actions: up/down/left/right/space/return/tab/esc/pageup/pagedown/home/end/delete
+# Combinations: cmd+shift+5, cmd+option+p, ctrl+alt+left
+# Disable an action with: none
+# *_double is the double-click action. power is the 1号/power key; its long press remains system/firmware behavior.
+
+up = up
+up_double = none
+down = down
+down_double = none
+left = left
+left_double = none
+right = right
+right_double = none
+center = space
+center_double = none
+power = none
+power_double = none
+key2 = cmd+shift+5
+key2_double = none
+enabled = true
+debug = false
+# false = Dock icon (lower memory); true = menu bar icon (more AppKit/Metal memory)
+menu_bar_icon = false

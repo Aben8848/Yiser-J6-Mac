@@ -1,0 +1,29 @@
+[package]
+name = "yiser-j6-bridge"
+version = "1.2.1"
+edition = "2021"
+description = "Native macOS menu bar bridge for Yiser-J6 Bluetooth ring remote"
+license = "MIT"
+
+[[bin]]
+name = "yiser-j6-bridge"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+strip = true
+panic = "abort"
+debug = false
+
+[profile.dev]
+opt-level = 0
+debug = true
+
+[dependencies]
+objc2 = { version = "0.6.5", features = ["std"] }
+objc2-app-kit = "0.3.2"
+objc2-foundation = "0.3.2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
